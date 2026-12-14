@@ -238,5 +238,3 @@ If no model is provided, the library simply decodes and returns the received fra
 - OpenCV display is optional; leaving `window_name` empty disables the display window.
 
 
-
-Specify your preferred license when publishing or distributing this library.
